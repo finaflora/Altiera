@@ -1,0 +1,12 @@
+{
+  "name": "altiera",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local cyberpunk chat interface for Ollama",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

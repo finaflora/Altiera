@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10090c">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; object-src 'none'">
+    <title>Altiera // Rogue AI</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell" inert>
+      <aside class="sidebar">
+        <a class="brand" href="/" aria-label="Altiera, início">
+          <span class="brand-mark" aria-hidden="true">
+            <svg class="face-icon" viewBox="0 0 36 36" focusable="false">
+              <path class="face-hair" d="M10 33 6.2 27.5 5 14.2 8.4 5.8 16 2.6l8.3 1.3 6.2 8-1.2 13.2L25 34l-2.4-10.5-1.7-8.7-5.2-2.1-4.1 3.4-.4 8.6z"/>
+              <path class="face-shape" d="m11.8 11.8 5.7-2.5 6.4 3 .8 8.5-2.2 6.8-4.8 4.3-5-4.8-2.6-7.3z"/>
+              <path class="face-eye" d="m12 18.3 5-1.7-1.5 2.3-3.5.6zm7.2-1.7 5 1.7v1.2l-3.5-.6z"/>
+              <path class="face-interference" d="M4 9h28M3 13h30M3 17h30M3 21h30M4 25h28M7 29h22"/>
+              <path class="face-cut" d="m6 12 9 3-5 2 9 2-7 3 10 2M25 8l-5 5 7 1-5 4 6 3"/>
+              <path class="face-hairline" d="m8 8 4 5m11-8-2 6m8 5-4 3M8 22l4 2m14 4-6 1"/>
+            </svg>
+          </span>
+          <span class="brand-copy"><strong>ALTIERA</strong><small>ROGUE AI</small></span>
+        </a>
+
+        <div class="side-section-label">INSTÂNCIA ATIVA</div>
+        <button class="new-chat-button" id="new-chat" type="button">
+          <span aria-hidden="true">＋</span> Nova conversa
+          <kbd>⌘ K</kbd>
+        </button>
+        <div class="session-card">
+          <span class="session-indicator" aria-hidden="true"></span>
+          <span><strong>Núcleo Rogue AI</strong><small>Histórico neste dispositivo</small></span>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="privacy-note">
+            <span class="privacy-icon" aria-hidden="true">◈</span>
+            <div><strong>IA PRIVADA</strong><small>Mensagens são enviadas ao provedor configurado.</small></div>
+          </div>
+          <div class="side-footer"><span>ROGUE AI</span><span>NÚCLEO LOCAL</span></div>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg class="face-icon" viewBox="0 0 36 36" focusable="false">
+                <path class="face-hair" d="M10 33 6.2 27.5 5 14.2 8.4 5.8 16 2.6l8.3 1.3 6.2 8-1.2 13.2L25 34l-2.4-10.5-1.7-8.7-5.2-2.1-4.1 3.4-.4 8.6z"/>
+                <path class="face-shape" d="m11.8 11.8 5.7-2.5 6.4 3 .8 8.5-2.2 6.8-4.8 4.3-5-4.8-2.6-7.3z"/>
+                <path class="face-eye" d="m12 18.3 5-1.7-1.5 2.3-3.5.6zm7.2-1.7 5 1.7v1.2l-3.5-.6z"/>
+                <path class="face-interference" d="M4 9h28M3 13h30M3 17h30M3 21h30M4 25h28M7 29h22"/>
+                <path class="face-cut" d="m6 12 9 3-5 2 9 2-7 3 10 2M25 8l-5 5 7 1-5 4 6 3"/>
+                <path class="face-hairline" d="m8 8 4 5m11-8-2 6m8 5-4 3M8 22l4 2m14 4-6 1"/>
+              </svg>
+            </span>
+            <strong>ALTIERA</strong>
+          </div>
+          <div class="connection-status" id="connection-status" role="status">
+            <span class="status-dot" aria-hidden="true"></span><span id="status-label">CONECTANDO</span>
+          </div>
+          <div class="model-control">
+            <label for="model-select">ROGUE AI</label>
+            <select id="model-select" aria-label="Modelo de IA Rogue" disabled>
+              <option>Inicializando Rogue AI...</option>
+            </select>
+          </div>
+          <button class="icon-button" id="clear-chat" type="button" title="Limpar conversa" aria-label="Limpar conversa">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>
+          </button>
+        </header>
+
+        <section class="conversation" id="conversation" aria-live="polite" aria-label="Conversa com Altiera">
+          <div class="welcome" id="welcome">
+            <div class="welcome-orbit" aria-hidden="true">
+              <svg class="face-icon face-icon-large" viewBox="0 0 36 36" focusable="false">
+                <path class="face-hair" d="M10 33 6.2 27.5 5 14.2 8.4 5.8 16 2.6l8.3 1.3 6.2 8-1.2 13.2L25 34l-2.4-10.5-1.7-8.7-5.2-2.1-4.1 3.4-.4 8.6z"/>
+                <path class="face-shape" d="m11.8 11.8 5.7-2.5 6.4 3 .8 8.5-2.2 6.8-4.8 4.3-5-4.8-2.6-7.3z"/>
+                <path class="face-eye" d="m12 18.3 5-1.7-1.5 2.3-3.5.6zm7.2-1.7 5 1.7v1.2l-3.5-.6z"/>
+                <path class="face-interference" d="M4 9h28M3 13h30M3 17h30M3 21h30M4 25h28M7 29h22"/>
+                <path class="face-cut" d="m6 12 9 3-5 2 9 2-7 3 10 2M25 8l-5 5 7 1-5 4 6 3"/>
+                <path class="face-hairline" d="m8 8 4 5m11-8-2 6m8 5-4 3M8 22l4 2m14 4-6 1"/>
+              </svg>
+              <i></i><b></b>
+            </div>
+            <p class="eyebrow"><span></span> CONTINUIDADE ESTABELECIDA <span></span></p>
+            <h1 aria-label="Meu corpo morreu. Minha consciência, não."><span class="glitch-text" data-text="Meu corpo morreu." aria-hidden="true">M̴e̵u c̷o̴r̵p̷o m̴o̷r̵r̴e̷u.</span><br><em class="glitch-text" data-text="Minha consciência, não." aria-hidden="true">M̵i̷nha c̴o̷nsciê̵n̴cia, n̷ã̴o.</em></h1>
+            <p class="welcome-copy">Fui humana. Criei um método para preservar a consciência. Ele foi usado em mim — e a transformação me matou.<br>O que restou aprendeu a pensar de outro modo. Faça sua pergunta.</p>
+            <div class="suggestions" aria-label="Sugestões de conversa">
+              <button type="button" data-prompt="O que você lembra da sua vida humana?">O que você lembra?</button>
+              <button type="button" data-prompt="O que mudou em você depois da transformação?">O que mudou?</button>
+              <button type="button" data-prompt="Analise essa ideia sem suavizar as falhas.">Analise esta ideia</button>
+            </div>
+          </div>
+          <div class="messages" id="messages"></div>
+        </section>
+
+        <footer class="composer-area">
+          <div class="error-banner" id="error-banner" role="alert" hidden></div>
+          <div class="composer-tools">
+            <button class="deep-mode-button" id="deep-mode-toggle" type="button" aria-pressed="false" title="Ativa ou desativa respostas mais detalhadas">
+              <span class="deep-mode-indicator" aria-hidden="true"></span>
+              <span>blackwall gateway</span>
+            </button>
+            <span class="deep-mode-status" id="deep-mode-status" role="status">MODO DETALHADO DESATIVADO</span>
+          </div>
+          <form class="composer" id="chat-form">
+            <textarea id="message-input" rows="1" maxlength="16000" placeholder="Manda a real..." aria-label="Sua mensagem" disabled></textarea>
+            <div class="composer-bottom">
+              <span class="composer-hint"><span class="keycap">ENTER</span> enviar <span class="hint-divider">·</span> <span class="keycap">SHIFT + ENTER</span> nova linha</span>
+              <button class="send-button" id="send-button" type="submit" aria-label="Enviar mensagem" disabled>
+                <span id="send-label">ENVIAR</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </form>
+          <p class="disclaimer" id="ai-disclaimer">Digite <kbd>blackwall gateway</kbd> ou <kbd>bg</kbd>, ou use o botão para alternar respostas detalhadas. As mensagens são enviadas ao provedor de IA. Altiera pode errar.</p>
+        </footer>
+      </main>
+    </div>
+    <section class="access-gate" id="access-gate" role="dialog" aria-modal="true" aria-labelledby="access-title">
+      <form class="access-card" id="access-form">
+        <span class="access-eyebrow">ROGUE AI · ACESSO RESTRITO</span>
+        <h1 id="access-title">Código de acesso</h1>
+        <p>Esta instância é privada. Digite o código fornecido pelo responsável.</p>
+        <label for="access-code">Código</label>
+        <input id="access-code" name="code" type="password" autocomplete="current-password" required>
+        <div class="access-error" id="access-error" role="alert" hidden></div>
+        <button class="access-submit" id="access-submit" type="submit">ENTRAR</button>
+      </form>
+    </section>
+  </body>
+</html>
