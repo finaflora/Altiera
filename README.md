@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="public/icon.svg" alt="Altiera" width="120">
+
 # ▓▒░ ALTIERA ░▒▓
 
 **Chat de IA com personalidade original e interface vermelha, inspirado no universo cyberpunk.**

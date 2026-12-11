@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="Altiera">
+  <rect width="36" height="36" rx="7" fill="#10090c"/>
+  <path fill="#19070b" stroke="#ff173b" stroke-width=".9" d="M10 33 6.2 27.5 5 14.2 8.4 5.8 16 2.6l8.3 1.3 6.2 8-1.2 13.2L25 34l-2.4-10.5-1.7-8.7-5.2-2.1-4.1 3.4-.4 8.6z"/>
+  <path fill="#a31528" stroke="#ff6974" stroke-width=".65" d="m11.8 11.8 5.7-2.5 6.4 3 .8 8.5-2.2 6.8-4.8 4.3-5-4.8-2.6-7.3z"/>
+  <path fill="#10090c" d="m12 18.3 5-1.7-1.5 2.3-3.5.6zm7.2-1.7 5 1.7v1.2l-3.5-.6z"/>
+  <path fill="none" stroke="#ff394d" stroke-width=".7" opacity=".72" d="M4 9h28M3 13h30M3 17h30M3 21h30M4 25h28M7 29h22"/>
+  <path fill="none" stroke="#ff9aa0" stroke-width=".6" opacity=".68" d="m6 12 9 3-5 2 9 2-7 3 10 2M25 8l-5 5 7 1-5 4 6 3"/>
+  <path fill="none" stroke="#ff6474" stroke-width=".55" opacity=".8" d="m8 8 4 5m11-8-2 6m8 5-4 3M8 22l4 2m14 4-6 1"/>
+</svg>
