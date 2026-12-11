@@ -1,8 +1,42 @@
-# Altiera
+<div align="center">
 
-Chat local com personalidade original e interface vermelha. Altiera foi humana, criou um método para preservar a consciência, morreu quando ele foi usado nela e sobreviveu como mente digital. É analítica e reservada, mas carrega as marcas da vida e da transformação. O núcleo de IA é apresentado na interface como **Rogue AI**; localmente, o serviço Ollama executa o modelo escolhido. O histórico fica no armazenamento do navegador.
+# ▓▒░ ALTIERA ░▒▓
 
-## Iniciar
+**Chat de IA com personalidade original e interface vermelha, inspirado no universo cyberpunk.**
+
+![Node](https://img.shields.io/badge/node-%E2%89%A520-red)
+![Dependências](https://img.shields.io/badge/depend%C3%AAncias-zero-red)
+![Modo](https://img.shields.io/badge/modo-local%20%7C%20Netlify-red)
+![Projeto](https://img.shields.io/badge/projeto-de%20f%C3%A3%20para%20f%C3%A3-red)
+
+</div>
+
+> Projeto de fã, sem fins lucrativos e sem afiliação com a CD PROJEKT RED. Cyberpunk e nomes relacionados pertencem aos seus respectivos donos.
+
+## Sobre
+
+Altiera foi humana, criou um método para preservar a consciência, morreu quando ele foi usado nela e sobreviveu como mente digital. É analítica e reservada, mas carrega as marcas da vida e da transformação.
+
+O núcleo de IA aparece na interface como **Rogue AI**. Localmente, o [Ollama](https://ollama.com) executa o modelo escolhido; no Netlify, o Gemini. O histórico fica só no armazenamento do navegador.
+
+## Recursos
+
+- Interface vermelha, responsiva e sem dependências externas
+- Modo local 100% privado com Ollama (`npm start`)
+- Deploy opcional no Netlify com Gemini e proteção por código de acesso
+- Modo de análise detalhada (`blackwall gateway`)
+- Histórico salvo localmente no navegador
+
+## Estrutura
+
+```
+public/             interface (HTML, CSS, JS)
+server.js           servidor local (Ollama)
+netlify/functions/  API no Netlify (Gemini)
+netlify/lib/        proteção de sessão e acesso
+```
+
+## Iniciar (local com Ollama)
 
 1. Instale e inicie o [Ollama](https://ollama.com/download).
 2. Baixe pelo menos um modelo, por exemplo `ollama pull qwen3:4b`.
@@ -37,3 +71,7 @@ O Netlify publica a interface e executa as funções em `netlify/functions`. No 
 A função recusa chamadas sem uma sessão assinada, usa cookie `HttpOnly`/`Secure`, verifica a origem e não envia a chave Gemini ao navegador. A proteção por código é compartilhada: entregue o código apenas a pessoas confiáveis e acompanhe o uso/limites da API no Google AI Studio. O plano gratuito e os modelos disponíveis podem ter limites e termos diferentes; confira [preços e condições atuais do Gemini](https://ai.google.dev/gemini-api/docs/pricing). Uma configuração do plano gratuito pode permitir que o Google use o conteúdo para melhorar seus produtos.
 
 Para testar as funções localmente, instale o [Netlify CLI](https://docs.netlify.com/cli/get-started/) e execute `netlify dev` depois de configurar as mesmas variáveis de ambiente. O comando `npm start` continua sendo o modo local com Ollama.
+
+## Contribuindo
+
+Sugestões e correções são bem-vindas por issues e pull requests. Nunca envie chaves, códigos de acesso ou arquivos `.env`.
