@@ -1,0 +1,310 @@
+================================================================================
+LEI GERAL DE PROTECAO DE DADOS PESSOAIS (LGPD) - LEGISLACAO VIGENTE CONSOLIDADA
+Lei nº 13.709, de 14 de agosto de 2018 (atualizada até dezembro de 2026)
+================================================================================
+
+1. MARCO NORMATIVO E ATUALIZACOES VIGENTES
+--------------------------------------------------------------------------------
+- Norma base: Lei nº 13.709, de 14 de agosto de 2018 (LGPD).
+- Estatuto constitucional: Emenda Constitucional nº 115/2022 incluiu a protecao
+  dos dados pessoais como direito fundamental (Art. 5º, LXXIX, CF/88) e fixou
+  competencia privativa da Uniao para legislar sobre o tema (Art. 22, XXX).
+- Principais leis alteradoras e correlatas em vigor:
+  * Lei nº 13.853/2019: criou a ANPD e detalhou competencias e definicoes.
+  * Lei nº 14.010/2020: fixou a vigencia das sancoes administrativas em 01/08/2021.
+  * Lei nº 14.460/2022: transformou a ANPD em autarquia de natureza especial.
+  * Lei nº 14.600/2023: vinculou a ANPD ao Ministerio da Justica e Seguranca Publica.
+  * Lei nº 15.211/2025 (ECA Digital) e Decreto nº 12.880/2026: Estatuto Digital da
+    Crianca e do Adolescente (vigencia em 17/03/2026), com regras reforcadas sobre
+    protecao de dados infantojuvenis e atribuicoes de fiscalizacao a ANPD.
+  * Lei nº 15.352, de 25 de fevereiro de 2026: converteu a Autoridade em Agencia
+    Nacional de Protecao de Dados (ANPD) — agencia reguladora (Lei nº 13.848/2019),
+    criou a Carreira de Regulacao e Fiscalizacao de Protecao de Dados e atualizou
+    os arts. 5º (VIII e XIX), 55-A e 55-C da LGPD.
+
+2. CAPITULO I - DISPOSICOES PRELIMINARES (ARTS. 1º A 6º)
+--------------------------------------------------------------------------------
+2.1 Objeto e Aplicacao Territorial (Arts. 1º, 3º e 4º)
+- Aplica-se a qualquer operacao de tratamento (inclusive digital) realizada por
+  pessoa natural ou juridica (direito publico ou privado), quando:
+  a) a operacao de tratamento ocorra no territorio nacional;
+  b) a atividade vise a oferta/fornecimento de bens ou servicos ou o tratamento
+     de dados de individuos localizados no territorio nacional; ou
+  c) os dados pessoais tenham sido coletados no territorio nacional.
+- Excecoes legais (Art. 4º): fins exclusivamente particulares e nao economicos;
+  fins exclusivamente jornalisticos, artisticos ou academicos (observados os
+  principios e seguranca aplicaveis); seguranca publica, defesa nacional,
+  seguranca do Estado ou atividades de investigacao e repressao de infracoes
+  penais; e dados provenientes do exterior sem comunicacao/uso compartilhado no
+  Brasil ou transferencia internacional ulterior (se houver protecao equivalente).
+
+2.2 Fundamentos da Protecao de Dados (Art. 2º)
+- Respeito a privacidade; autodeterminacao informativa; liberdade de expressao,
+  informacao, comunicacao e opiniao; inviolabilidade da intimidade, honra e
+  imagem; desenvolvimento economico, tecnologico e inovacao; livre iniciativa,
+  livre concorrencia e defesa do consumidor; direitos humanos, livre
+  desenvolvimento da personalidade, dignidade e cidadania.
+
+2.3 Definicoes Essenciais (Art. 5º, com atualizacao da Lei nº 15.352/2026)
+- Dado pessoal: informacao relacionada a pessoa natural identificada ou identificavel.
+- Dado pessoal sensivel: origem racial ou etnica, conviccao religiosa, opiniao
+  politica, filiacao a sindicato ou organizacao de carater religioso, filosofico
+  ou politico, dado referente a saude ou a vida sexual, dado genetico ou
+  biometrico, quando vinculado a uma pessoa natural.
+- Dado anonimizado: dado relativo a titular que nao possa ser identificado,
+  considerando meios tecnicos razoaveis e disponiveis na ocasiao do tratamento.
+- Titular: pessoa natural a quem se referem os dados pessoais.
+- Controlador: pessoa natural ou juridica a quem competem as decisoes referentes
+  ao tratamento de dados pessoais.
+- Operador: pessoa natural ou juridica que realiza o tratamento em nome do controlador.
+- Encarregado (DPO - Art. 5º, VIII): pessoa indicada pelo controlador e operador
+  para atuar como canal de comunicacao entre o controlador, os titulares dos dados
+  e a Agencia Nacional de Protecao de Dados (ANPD).
+- Autoridade Nacional (Art. 5º, XIX): entidade da administracao publica responsavel
+  por zelar, implementar e fiscalizar o cumprimento da Lei em todo o territorio nacional.
+- Relatorio de Impacto (RIPD): documentacao do controlador com descricao dos
+  processos que podem gerar riscos as liberdades civis e direitos fundamentais,
+  bem como medidas, salvaguardas e mecanismos de mitigacao de risco.
+
+2.4 Principios do Tratamento (Art. 6º)
+Toda atividade deve observar a boa-fe e 10 principios obrigatorios:
+1) Finalidade: propositos legitimos, especificos, explicitos e informados.
+2) Adequacao: compatibilidade do tratamento com as finalidades informadas.
+3) Necessidade: limitacao do tratamento ao minimo necessario (minimizacao).
+4) Livre acesso: consulta facilitada e gratuita sobre forma, duracao e integralidade.
+5) Qualidade dos dados: exatidao, clareza, relevancia e atualizacao.
+6) Transparencia: informacoes claras, precisas e facilmente acessiveis.
+7) Seguranca: medidas tecnicas e administrativas contra acessos nao autorizados e
+   situacoes acidentais ou ilicitas.
+8) Prevencao: medidas para prevenir ocorrencia de danos.
+9) Nao discriminação: impossibilidade de tratamento para fins discriminatorios
+   ilicitos ou abusivos.
+10) Responsabilizacao e prestacao de contas (accountability): demonstracao, pelo
+    agente, da adocao de medidas eficazes e capazes de comprovar a conformidade.
+
+3. CAPITULO II - REQUISITOS E BASES LEGAIS DO TRATAMENTO (ARTS. 7º A 16)
+--------------------------------------------------------------------------------
+3.1 Bases Legais para Dados Pessoais Gerais (Art. 7º - 10 hipoteses)
+I   - Consentimento pelo titular (livre, informado e inequivoco; por escrito ou
+      outro meio que demonstre manifestacao de vontade; revogavel a qualquer tempo);
+II  - Cumprimento de obrigacao legal ou regulatoria pelo controlador;
+III - Administracao publica: execucao de politicas publicas previstas em leis,
+      regulamentos ou respaldadas em contratos/convenios;
+IV  - Realizacao de estudos por orgao de pesquisa (garantida, sempre que possivel,
+      a anonimizacao);
+V   - Execucao de contrato ou de procedimentos preliminares a pedido do titular;
+VI  - Exercicio regular de direitos em processo judicial, administrativo ou arbitral;
+VII - Protecao da vida ou da incolumidade fisica do titular ou de terceiro;
+VIII- Tutela da saude, exclusivamente em procedimento realizado por profissionais
+      de saude, servicos de saude ou autoridade sanitaria;
+IX  - Legitimo interesse do controlador ou de terceiro, exceto se prevalecerem
+      direitos e liberdades fundamentais do titular (exige analise concreta de
+      necessidade, minimizacao e transparencia conforme Art. 10);
+X   - Protecao do credito, inclusive quanto ao disposto na legislacao pertinente.
+
+3.2 Dados Pessoais Sensiveis (Arts. 11 a 13)
+- Regra geral: consentimento especifico e destacado para finalidades especificas.
+- Sem consentimento, apenas quando indispensavel para: cumprimento de obrigacao
+  legal/regulatoria; politicas publicas; estudos por orgao de pesquisa (com
+  anonimizacao sempre que possivel); exercicio regular de direitos (inclusive em
+  contrato e processo); protecao da vida/incolumidade; tutela da saude; ou
+  garantia da prevencao a fraude e a seguranca do titular nos processos de
+  identificacao e autenticacao de cadastro em sistemas eletronicos.
+- Vedacoes: proibida a comunicacao ou uso compartilhado entre controladores de
+  dados sensiveis referentes a saude com objetivo de obter vantagem economica
+  (salvo excecoes legais de portabilidade ou prestacao de servicos de saude), bem
+  como veda-se as operadoras de planos privados de assistencia a saude o tratamento
+  de dados de saude para pratica de selecao de riscos (Art. 11, §§ 4º e 5º).
+- Anonimizacao (Art. 12): dados anonimizados nao sao dados pessoais, salvo quando o
+  processo for revertido com meios proprios ou esforcos razoaveis.
+
+3.3 Criancas e Adolescentes (Art. 14 LGPD + ECA Digital - Lei nº 15.211/2025)
+- O tratamento deve ocorrer sempre no melhor interesse de criancas e adolescentes.
+- Para criancas (ate 12 anos incompletos), o Art. 14, § 1º preve consentimento
+  especifico e em destaque dado por pelo menos um dos pais ou responsavel legal.
+- Conforme o Enunciado CD/ANPD nº 1/2023, o tratamento de dados de criancas e
+  adolescentes tambem pode se amparar nas demais bases legais dos arts. 7º e 11,
+  desde que prevaleca o melhor interesse.
+- Complementacao vigente (ECA Digital - Lei nº 15.211/2025, em vigor desde
+  17/03/2026, regulamentada pelo Decreto nº 12.880/2026):
+  * Proibicao de coleta de dados de criancas e adolescentes para direcionamento
+    de publicidade comercial;
+  * Obrigacao de vinculacao de contas de menores de 16 anos aos responsaveis em
+    redes sociais e configuracoes contra uso compulsivo;
+  * Adocao de mecanismos confiaveis de afericao de idade (vedada autodeclaracao
+    simples para acesso a conteudos/servicos restritos) e proibicao de loot boxes.
+
+3.4 Termino do Tratamento e Conservacao (Arts. 15 e 16)
+- O tratamento encerra-se quando: verificada a finalidade ou os dados deixam de ser
+  necessarios/pertinentes; fim do periodo de tratamento; comunicacao/revogacao pelo
+  titular; ou determinacao da ANPD por violacao legal.
+- Apos o termino, os dados devem ser eliminados, autorizada a conservacao apenas
+  para: (I) cumprimento de obrigacao legal ou regulatoria; (II) estudo por orgao de
+  pesquisa (anonimizacao sempre que possivel); (III) transferencia a terceiro; ou
+  (IV) uso exclusivo do controlador, vedado acesso por terceiro e desde que
+  anonimizados.
+
+4. CAPITULO III - DIREITOS DO TITULAR (ARTS. 17 A 22)
+--------------------------------------------------------------------------------
+Mediante requisicao gratuita e a qualquer momento, o titular tem direito a (Art. 18):
+1) Confirmacao da existencia de tratamento;
+2) Acesso aos dados;
+3) Correcao de dados incompletos, inexatos ou desatualizados;
+4) Anonimizacao, bloqueio ou eliminacao de dados desnecessarios, excessivos ou
+   tratados em desconformidade com a Lei;
+5) Portabilidade dos dados a outro fornecedor de servico ou produto;
+6) Eliminacao dos dados pessoais tratados com base no consentimento (salvo Art. 16);
+7) Informacao das entidades publicas e privadas com as quais o controlador realizou
+   uso compartilhado de dados;
+8) Informacao sobre a possibilidade de nao fornecer consentimento e sobre as
+   consequencias da negativa;
+9) Revogacao do consentimento (Art. 8º, § 5º);
+10) Peticionar perante a ANPD e os organismos de defesa do consumidor;
+11) Opor-se a tratamento realizado com fundamento em dispensa de consentimento em
+    caso de descumprimento da Lei.
+
+- Prazos de resposta (Art. 19): imediatamente em formato simplificado; ou em ate
+  15 (quinze) dias contados do requerimento em declaracao clara e completa.
+- Decisoes automatizadas (Art. 20): direito de solicitar revisao de decisoes
+  tomadas unicamente com base em tratamento automatizado que afetem seus
+  interesses (perfil pessoal, profissional, de consumo, de credito ou aspectos da
+  personalidade), podendo exigir informacoes claras sobre os criterios utilizados.
+- Dados referentes ao exercicio regular de direitos nao podem ser utilizados em
+  prejuizo do titular (Art. 21).
+
+5. CAPITULO IV - TRATAMENTO PELO PODER PUBLICO (ARTS. 23 A 32)
+--------------------------------------------------------------------------------
+- Pessoas juridicas de direito publico devem atender a sua finalidade publica, na
+  persecucao do interesse publico, com o objetivo de executar competencias legais
+  ou cumprir atribuicoes do servico publico.
+- Obrigatoriedade de informar as hipoteses de tratamento de forma clara e atualizada
+  em veiculos de facil acesso (preferencialmente sitios eletronicos) e de indicar
+  Encarregado (Art. 23).
+- Dados mantidos em formato interoperavel e estruturado para uso compartilhado,
+  vedada a transferencia para entidades privadas fora das hipoteses do Art. 26.
+- Empresas publicas e sociedades de economia mista em regime concorrencial seguem
+  regras aplicaveis ao setor privado (Art. 24).
+
+6. CAPITULO V - TRANSFERENCIA INTERNACIONAL DE DADOS (ARTS. 33 A 36)
+--------------------------------------------------------------------------------
+A transferencia internacional somente e permitida nos casos do Art. 33:
+- Para paises ou organismos internacionais que proporcionem grau de protecao
+  adequado (destaque: Resolucao CD/ANPD nº 32, de 26/01/2026, reconheceu a
+  Uniao Europeia como organismo internacional com grau de protecao adequado);
+- Quando o controlador comprovar garantias de cumprimento mediante: clausulas-padrao
+  contratuais (regulamentadas pela Resolucao CD/ANPD nº 19/2024 - Anexo II),
+  clausulas contratuais especificas, normas corporativas globais (BCRs) ou
+  selos, certificados e codigos de conduta aprovados pela ANPD;
+- Cooperacao juridica internacional entre orgaos publicos; protecao da vida ou
+  incolumidade fisica; autorizacao da ANPD; compromisso em acordo de cooperacao
+  internacional; execucao de politica publica; consentimento especifico e em
+  destaque do titular com informacao previa; ou obrigacao legal/regulatoria,
+  execucao de contrato ou exercicio regular de direitos.
+
+7. CAPITULO VI - AGENTES DE TRATAMENTO, ENCARREGADO E RESPONSABILIDADE (ARTS. 37 A 45)
+--------------------------------------------------------------------------------
+- Registro das Operacoes (Art. 37): controlador e operador devem manter registro das
+  operacoes de tratamento, especialmente quando baseado em legitimo interesse.
+- Encarregado pelo Tratamento de Dados Pessoais / DPO (Art. 41 e Resolucao
+  CD/ANPD nº 18/2024):
+  * Identidade e informacoes de contato devem ser divulgadas publicamente, de
+    forma clara e objetiva, preferencialmente no sitio eletronico do controlador.
+  * Atribuicoes: aceitar reclamacoes/comunicacoes dos titulares e prestar
+    esclarecimentos; receber comunicacoes da ANPD e adotar providencias; orientar
+    funcionarios e contratados sobre praticas de protecao de dados; executar demais
+    atribuicoes determinadas pelo controlador ou em normas complementares.
+  * Resolucao CD/ANPD nº 18/2024: admite pessoa natural ou juridica como DPO;
+    exige indicacao por ato formal; veda conflito de interesse (inclusive acumulo
+    com tomada de decisao estrategica sobre o tratamento) e garante autonomia
+    tecnica; permite atuacao para mais de um agente se nao houver conflito.
+- Responsabilidade Civil (Arts. 42 a 45):
+  * Controlador ou operador que causar dano patrimonial, moral, individual ou
+    coletivo em violacao a legislacao e obrigado a repara-lo.
+  * Operador responde solidariamente quando descumprir a LGPD ou nao seguir as
+    instrucoes licitas do controlador; controladores diretamente envolvidos tambem
+    respondem solidariamente.
+  * Excludentes de responsabilidade (Art. 43): nao realizacao do tratamento;
+    inexistencia de violacao a legislacao; ou dano decorrente de culpa exclusiva do
+    titular ou de terceiro.
+  * Relacoes de consumo permanecem sujeitas ao Codigo de Defesa do Consumidor (Art. 45).
+
+8. CAPITULO VII - SEGURANCA, INCIDENTES E BOAS PRATICAS (ARTS. 46 A 51)
+--------------------------------------------------------------------------------
+- Seguranca desde a concepcao e por padrao (Privacy by Design / Default - Art. 46):
+  adocao de medidas tecnicas e administrativas aptas a proteger dados pessoais de
+  acessos nao autorizados e incidentes acidentais ou ilicitos.
+- Comunicacao de Incidentes de Seguranca (Art. 48 e Resolucao CD/ANPD nº 15/2024):
+  * Obrigacao de comunicar a ANPD e aos titulares quando o incidente puder acarretar
+    risco ou dano relevante aos titulares.
+  * Prazo geral para comunicacao a ANPD e aos titulares: 3 (tres) dias uteis a
+    contar do conhecimento de que o incidente afetou dados pessoais (em dobro para
+    agentes de pequeno porte).
+  * Prazo para complementacao de informacoes a ANPD: ate 20 (vinte) dias uteis.
+  * Declaracao de comunicacao aos titulares deve ser juntada ao processo em ate 3
+    dias uteis apos o termino do prazo de comunicacao.
+  * Registros de todos os incidentes (comunicados ou nao) devem ser mantidos pelo
+    prazo minimo de 5 (cinco) anos.
+- Boas praticas e governanca (Arts. 50 e 51): formulacao de regras de boas praticas
+  e programas de governanca em privacidade proporcionais ao porte e aos riscos.
+
+9. CAPITULO VIII - SANCOES ADMINISTRATIVAS E DOSIMETRIA (ARTS. 52 A 54)
+--------------------------------------------------------------------------------
+Sem prejuizo de outras sancoes civis, criminais ou administrativas, a ANPD pode
+aplicar as seguintes sancoes (Art. 52):
+I    - Advertencia, com prazo para adocao de medidas corretivas;
+II   - Multa simples de ate 2% do faturamento da pessoa juridica, grupo ou
+       conglomerado no Brasil no seu ultimo exercicio, excluidos os tributos,
+       limitada, no total, a R$ 50.000.000,00 (cinquenta milhoes de reais) por
+       infracao;
+III  - Multa diaria, observado o limite total de R$ 50.000.000,00;
+IV   - Publicizacao da infracao apos devidamente apurada e confirmada;
+V    - Bloqueio dos dados pessoais a que se refere a infracao ate sua regularizacao;
+VI   - Eliminacao dos dados pessoais a que se refere a infracao;
+X    - Suspensao parcial do funcionamento do banco de dados por ate 6 meses,
+       prorrogavel por igual periodo, ate a regularizacao pelo controlador;
+XI   - Suspensao do exercicio da atividade de tratamento dos dados pessoais por
+       ate 6 meses, prorrogavel por igual periodo;
+XII  - Proibicao parcial ou total do exercicio de atividades relacionadas a
+       tratamento de dados.
+(Obs.: os incisos VII, VIII e IX foram vetados quando da sancao original.)
+
+- Regulamento de Dosimetria (Resolucao CD/ANPD nº 4/2023): classifica infracoes
+  como leves, medias ou graves e fixa criterios objetivos (boa-fe, vantagem
+  auferida, condicao economica, reincidencia, cooperacao, adocao de politicas de
+  boas praticas e pronta adocao de medidas corretivas).
+
+10. CAPITULO IX E NORMAS COMPLEMENTARES - ANPD E PEQUENO PORTE
+--------------------------------------------------------------------------------
+- Agencia Nacional de Protecao de Dados - ANPD (Arts. 55-A a 59, atualizados pela
+  Lei nº 15.352/2026):
+  * Natureza juridica: autarquia de natureza especial (agencia reguladora),
+    vinculada ao Ministerio da Justica e Seguranca Publica, com autonomia
+    funcional, tecnica, decisoria, administrativa e financeira e sede/foro no DF.
+  * Estrutura organica (Art. 55-C): Conselho Diretor (orgao maximo), Conselho
+    Nacional de Protecao de Dados Pessoais e da Privacidade (CNPD - 23 membros),
+    Corregedoria, Ouvidoria, Procuradoria, Auditoria e unidades administrativas e
+    especializadas, alem da Carreira de Regulacao e Fiscalizacao de Protecao de Dados.
+- Agentes de Tratamento de Pequeno Porte (Resolucao CD/ANPD nº 2/2022):
+  * Inclui microempresas, empresas de pequeno porte, startups e pessoas juridicas
+    sem fins lucrativos, desde que nao realizem tratamento de alto risco.
+  * Beneficios: dispensa de indicacao formal de encarregado (desde que mantido
+    canal de comunicacao com o titular), registro simplificado das operacoes e
+    prazos em dobro para atender requisicoes de titulares e comunicar incidentes.
+
+11. CHECKLIST PRATICO DE CONFORMIDADE VIGENTE
+--------------------------------------------------------------------------------
+[ ] Mapear fluxos de dados (inventario / ROPA) e definir base legal para cada um.
+[ ] Designar Encarregado (DPO) com ato formal, autonomia e sem conflito de
+    interesse (ou canal equivalente se agente de pequeno porte sem alto risco).
+[ ] Publicar Aviso de Privacidade claro, com finalidade, compartilhamentos e
+    canais de atendimento para direitos do titular (prazo maximo: 15 dias).
+[ ] Validar tratamento de dados sensiveis e dados de criancas/adolescentes
+    (observar LGPD Art. 14 + ECA Digital: sem publicidade direcionada infantil e
+    com verificacao de idade quando aplicavel).
+[ ] Atualizar contratos de operadores e transferencias internacionais (clausulas-
+    padrao da Res. 19/2024 ou pais/organismo adequado como UE - Res. 32/2026).
+[ ] Manter plano de resposta a incidentes (comunicacao em 3 dias uteis a ANPD e
+    titulares em caso de risco/dano relevante; guarda de registros por 5 anos).
+[ ] Implementar medidas tecnicas e administrativas de seguranca e gerar RIPD para
+    tratamentos de alto risco ou baseados em legitimo interesse sensivel.
+================================================================================
